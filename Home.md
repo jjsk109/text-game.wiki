@@ -2,6 +2,7 @@
 * index.html을 브라우저에서 열면 바로 실행 가능
 * 필요한 환경: 브라우저만 있으면 됨 (Vanilla JS 기반)
 * 실행 예시 스크린샷
+<img width="702" height="447" alt="image" src="https://github.com/user-attachments/assets/8f8be616-0a2b-4787-a4b3-409a68f09aec" />
 
 # 2. 프로젝트 구조 (Developer Guide)
 ## 폴더 구조

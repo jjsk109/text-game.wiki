@@ -4,16 +4,22 @@
 * 실행 예시 스크린샷
 
 # 2. 프로젝트 구조 (Developer Guide)
-* HTML / CSS: UI 및 뷰 담당
-* js/: 게임 엔진
-  * gameState.js → 상태 저장
-  * episode.js → JSON 불러와서 스토리 전개
-  * main.js → 메인 루프
-  * country.js → 국가 세계관 정보
-* episode/: JSON 기반 스토리
-  * story_flow.json → 기본 시나리오
-  * story_flow_with_conditions.json → 조건 분기 추가된 시나리오
-  * recruitable.json → 동료 정보
+## 폴더 구조
+* index.html → 게임 실행 진입점
+* js/ → 게임 로직
+  * main.js : 메인 엔진
+  * gameState.js : 상태 관리
+  * episode.js : 스토리/에피소드 처리
+  * recruitable.js : 동료 모집 관련
+  * country.js : 세계관 국가 데이터
+  * nickEvnet.js : (아마 이벤트 처리, 오타로 보임: 내가 만든 이벤트 파일)
+* episode/ → 스토리 JSON
+  * mainEpisode/ : 주요 스토리 흐름
+    * story_flow.json, story_flow_country.json, recruitable.json, story_expansion_modules.json
+  * subEpisode/ : 적(라이벌?) 관련 에피소드 JSON
+* style/ : CSS
+* image/ : 이미지 리소스 (국가 깃발 등)
+* readme/ : 참고 이미지
 
 # 3. 스토리 작성 가이드
 * JSON 구조 설명 (선택지, 분기, 조건, 엔딩)
